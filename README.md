@@ -5,7 +5,6 @@ A production-ready eCommerce backend built with **NestJS**, **TypeScript**, and 
 ## Features
 
 - JWT Authentication & Authorization
-- Role-based Access Control (RBAC)
 - Product, Category & Brand Management
 - Shopping Cart & Wishlist
 - Order Management
