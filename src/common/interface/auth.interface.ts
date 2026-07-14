@@ -1,0 +1,13 @@
+import type { Request } from 'express';
+import { HUserDocument } from '../model';
+import { JwtPayload } from 'jsonwebtoken';
+import { Socket } from 'socket.io';
+
+export interface IAuthReq extends Request {
+  credentials: { user: HUserDocument; decoded: JwtPayload };
+}
+
+export interface IAuthSocket extends Socket {
+  credentials: { user: HUserDocument; decoded: JwtPayload };
+}
+export type CtxType = 'http' | 'ws' | 'rpc' | 'graphql';
